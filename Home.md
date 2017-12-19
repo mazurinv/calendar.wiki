@@ -1,5 +1,9 @@
 ## Overview
+Calendar looks like this:
 
+![calendar](http://mazurinv.ru/demo/calendar/calendar.png)
+
+You can also see the **[DEMO PAGE](http://mazurinv.ru/demo/calendar/)**
 
 
 ## Instructions
