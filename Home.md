@@ -30,4 +30,14 @@ You can also switch between two modes of dates choosing by method **setOneWay**
 
     cal.setOneWay(true);
 
+To track selected dates you can pass selectors of input elements linked to this dates in your form to constructor like this:
+
+    cal = new Calendar({
+      el: "#myCalendar", 
+      oneWay: false, 
+      date1Input: "#firstDate", 
+      date2Input: "#secondDate"
+    });
+
+
 You can see example in _example.html_
