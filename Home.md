@@ -1,7 +1,7 @@
 ## Overview
 Calendar looks like this:
 
-![calendar](http://mazurinv.ru/demo/calendar/calendar.png)
+![calendar](https://github.com/mazurinv/calendar/blob/master/calendar.png?raw=true)
 
 You can also see the **[DEMO PAGE](http://mazurinv.ru/demo/calendar/)**
 
